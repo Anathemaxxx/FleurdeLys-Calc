@@ -804,8 +804,11 @@ function calculateBPModsSMSS(gen, attacker, defender, move, field, desc, basePow
             desc.attackerAbility = attacker.ability;
         }
     }
-    if (!move.isMax && hasAteAbilityTypeChange) {
-        bpMods.push(5325);
+    if (!move.isMax && isNormalize) {
+    bpMods.push(6144);
+    }
+    else if (!move.isMax && hasAteAbilityTypeChange) {
+    bpMods.push(5325);
     }
     if ((attacker.hasAbility('Reckless') && (move.recoil || move.hasCrashDamage)) ||
         (attacker.hasAbility('Liquid Voice') && move.flags.sound) ||
