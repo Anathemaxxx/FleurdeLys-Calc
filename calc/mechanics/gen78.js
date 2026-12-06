@@ -741,6 +741,7 @@ function calculateBPModsSMSS(gen, attacker, defender, move, field, desc, basePow
             attacker.hasStatus('psn', 'tox') && move.category === 'Physical') ||
         (attacker.hasAbility('Mega Launcher') && move.flags.pulse) ||
         (attacker.hasAbility('Strong Jaw') && move.flags.bite) ||
+        (attacker.hasAbility('Sharpness') && move.flags.cut) ||
         (attacker.hasAbility('Steely Spirit') && move.hasType('Steel'))) {
         bpMods.push(6144);
         desc.attackerAbility = attacker.ability;
