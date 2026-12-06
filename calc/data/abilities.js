@@ -339,7 +339,7 @@ SS = SS.concat([
     'Fatal Precision',
     'Feline Prowess',
     'Mountaineer',
-    'ORAORAORAORA',
+    'Sharpness',
     'Parasitic Waste',
     'Pheonix Down',
     'Primal Armor',
