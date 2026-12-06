@@ -5263,8 +5263,8 @@ var Move = (function () {
             this.flags.sound = 1;
         if (data.isPulse)
             this.flags.pulse = 1;
-        if (data.isSword)
-            this.flags.sword = 1;
+        if (data.isSlicing)
+            this.flags.slicing = 1;
         if (data.isKick)
             this.flags.kick = 1;
         if (data.isBone)
@@ -5288,7 +5288,7 @@ var Move = (function () {
         'isBullet',
         'isSound',
         'isPulse',
-        'isSword',
+        'isSlicing',
         'isKick',
         'isBone',
         'zp',
