@@ -1856,11 +1856,11 @@ var XY_PATCH = {
     'Thousand Arrows': { bp: 90, type: 'Ground', target: 'allAdjacentFoes', category: 'Physical' },
     'Thousand Waves': { bp: 90, type: 'Ground', target: 'allAdjacentFoes', category: 'Physical' },
     'Water Shuriken': {
-        bp: 15,
+        bp: 20,
         type: 'Water',
-        multihit: [2, 5],
+        multihit: 3,
         priority: 1,
-        category: 'Physical'
+        category: 'Special'
     },
     'Dragon Ascent': {
         bp: 120,
