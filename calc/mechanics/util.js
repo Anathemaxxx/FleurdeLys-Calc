@@ -702,7 +702,7 @@ function getFinalSpeed(gen, pokemon, field, side) {
         mods *= 2;
     speed = pokeRound(speed * mods);
     if (pokemon.hasStatus('par') && !pokemon.hasAbility('Quick Feet')) {
-        speed = Math.floor(speed * (gen.num < 7 ? 0.25 : 0.5));
+        speed = Math.floor(speed * (gen.num < 7 ? 0.25 : 0.25));
     }
     speed = Math.min(gen.num <= 2 ? 999 : 10000, speed);
     return Math.max(1, speed);
